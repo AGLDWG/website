@@ -57,6 +57,9 @@ defined in our:
 
 - [IRI Guidelines](https://www.linked.data.gov.au/guidelines)
 
+The registration procedures and roles defined in the AGLDWG IRI
+Guidelines are based on ISO 19135-1:2015 [\[1\]](#1).
+
 In addition to meeting *Guidelines* criteria, requesters of PID IRIs
 will need to lodge requests in, and follow the steps of using, our *PID
 Allocations Catalogue*:
@@ -68,7 +71,5 @@ effect if approved by the Group at the 2018 AGM on the 2nd of August.
 
 ##### References
 
-<span id="1"></span>\[1\] International Organization for Standardization
-/ International Electrotechnical Commission "ISO/IEC 11179, Information
-Technology -- Metadata registries (MDR)", standard.
-<http://metadata-standards.org/11179/>, accessed 2018-06-07.
+<span id="1"></span>\[1\] International Organization for Standardization.
+[ISO 19135-1:2015 — Geographic information — Procedures for item registration — Part 1: Fundamentals](https://www.iso.org/standard/54721.html).
